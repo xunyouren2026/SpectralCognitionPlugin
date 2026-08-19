@@ -1,0 +1,100 @@
+{
+  "c1_depth_saturation": [
+    {
+      "depth": 2,
+      "gamma": 0.34105366965134937
+    },
+    {
+      "depth": 4,
+      "gamma": 0.32919436097145083
+    },
+    {
+      "depth": 8,
+      "gamma": 0.34937018487188554
+    },
+    {
+      "depth": 16,
+      "gamma": 0.3012659269939725
+    },
+    {
+      "depth": 32,
+      "gamma": 0.16088723517411077
+    }
+  ],
+  "c4a_width_invariance": [
+    {
+      "width": 32,
+      "gamma": 0.60391080710623
+    },
+    {
+      "width": 64,
+      "gamma": 0.48939624097612167
+    },
+    {
+      "width": 128,
+      "gamma": 0.34937018487188554
+    },
+    {
+      "width": 256,
+      "gamma": 0.29165494441986084
+    }
+  ],
+  "c4b_pruning_redundancy": [
+    {
+      "pruned_layer": 0,
+      "gamma_before": 0.271387227707439,
+      "gamma_after": 0.01919691194456795,
+      "delta": -0.25219031576287104
+    },
+    {
+      "pruned_layer": 1,
+      "gamma_before": 0.271387227707439,
+      "gamma_after": 0.03234875366858129,
+      "delta": -0.23903847403885772
+    },
+    {
+      "pruned_layer": 2,
+      "gamma_before": 0.271387227707439,
+      "gamma_after": 0.0503946207722442,
+      "delta": -0.2209926069351948
+    },
+    {
+      "pruned_layer": 3,
+      "gamma_before": 0.271387227707439,
+      "gamma_after": 0.06902785919131323,
+      "delta": -0.2023593685161258
+    },
+    {
+      "pruned_layer": 4,
+      "gamma_before": 0.271387227707439,
+      "gamma_after": 0.08984901606325163,
+      "delta": -0.18153821164418737
+    },
+    {
+      "pruned_layer": 5,
+      "gamma_before": 0.271387227707439,
+      "gamma_after": 0.11310445302903342,
+      "delta": -0.15828277467840557
+    },
+    {
+      "pruned_layer": 6,
+      "gamma_before": 0.271387227707439,
+      "gamma_after": 0.1372641364464976,
+      "delta": -0.1341230912609414
+    },
+    {
+      "pruned_layer": 7,
+      "gamma_before": 0.271387227707439,
+      "gamma_after": 0.16543732788543114,
+      "delta": -0.10594989982200786
+    }
+  ],
+  "c5_collapse_warning": {
+    "healthy": 0.32050682817186626,
+    "collapsed": 0.11691839539950404
+  },
+  "c2_real_depth_gradient": {
+    "shallow": 0.17007298353645536,
+    "deep": 0.12542759254574776
+  }
+}

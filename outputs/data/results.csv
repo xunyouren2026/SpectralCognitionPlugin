@@ -1,0 +1,17 @@
+metric,value
+baseline_test_acc,0.9215384721755981
+gamma_mean,0.9951279759407043
+noisy_base,0.7876923084259033
+noisy_gated,0.7923076748847961
+gating_delta,0.004615366458892822
+labelnoise_base,0.681538462638855
+labelnoise_reg,0.7707692384719849
+regularizer_delta,0.08923077583312988
+token_spectral_core,30
+token_h2o_core,25
+token_random_core,9.7
+kv_compression_ratio,1.8181818181818181
+kpz_lr,0.011144332202187175
+kpz_train_acc,1.0
+jailbreak_cosine,0.00981683935970068
+sdr_flip_rate,1.0

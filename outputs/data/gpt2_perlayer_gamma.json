@@ -1,0 +1,194 @@
+[
+  {
+    "layer": "transformer.h.0.attn.c_attn",
+    "gamma": 0.5772325992584229
+  },
+  {
+    "layer": "transformer.h.0.attn.c_proj",
+    "gamma": 0.6581389904022217
+  },
+  {
+    "layer": "transformer.h.0.mlp.c_fc",
+    "gamma": 0.5807310342788696
+  },
+  {
+    "layer": "transformer.h.0.mlp.c_proj",
+    "gamma": 0.2806801199913025
+  },
+  {
+    "layer": "transformer.h.1.attn.c_attn",
+    "gamma": 0.5976266860961914
+  },
+  {
+    "layer": "transformer.h.1.attn.c_proj",
+    "gamma": 0.6017154455184937
+  },
+  {
+    "layer": "transformer.h.1.mlp.c_fc",
+    "gamma": 0.3748461604118347
+  },
+  {
+    "layer": "transformer.h.1.mlp.c_proj",
+    "gamma": 0.899975061416626
+  },
+  {
+    "layer": "transformer.h.2.attn.c_attn",
+    "gamma": 0.8335356116294861
+  },
+  {
+    "layer": "transformer.h.2.attn.c_proj",
+    "gamma": 0.3100165128707886
+  },
+  {
+    "layer": "transformer.h.2.mlp.c_fc",
+    "gamma": 0.33525174856185913
+  },
+  {
+    "layer": "transformer.h.2.mlp.c_proj",
+    "gamma": 0.9937454462051392
+  },
+  {
+    "layer": "transformer.h.3.attn.c_attn",
+    "gamma": 0.7951958179473877
+  },
+  {
+    "layer": "transformer.h.3.attn.c_proj",
+    "gamma": 0.39225366711616516
+  },
+  {
+    "layer": "transformer.h.3.mlp.c_fc",
+    "gamma": 0.30103105306625366
+  },
+  {
+    "layer": "transformer.h.3.mlp.c_proj",
+    "gamma": 0.5437589287757874
+  },
+  {
+    "layer": "transformer.h.4.attn.c_attn",
+    "gamma": 0.6978457570075989
+  },
+  {
+    "layer": "transformer.h.4.attn.c_proj",
+    "gamma": 0.3607850670814514
+  },
+  {
+    "layer": "transformer.h.4.mlp.c_fc",
+    "gamma": 0.2758214771747589
+  },
+  {
+    "layer": "transformer.h.4.mlp.c_proj",
+    "gamma": 0.5110996961593628
+  },
+  {
+    "layer": "transformer.h.5.attn.c_attn",
+    "gamma": 0.37605398893356323
+  },
+  {
+    "layer": "transformer.h.5.attn.c_proj",
+    "gamma": 0.28477153182029724
+  },
+  {
+    "layer": "transformer.h.5.mlp.c_fc",
+    "gamma": 0.2647846043109894
+  },
+  {
+    "layer": "transformer.h.5.mlp.c_proj",
+    "gamma": 0.32065534591674805
+  },
+  {
+    "layer": "transformer.h.6.attn.c_attn",
+    "gamma": 0.4379197061061859
+  },
+  {
+    "layer": "transformer.h.6.attn.c_proj",
+    "gamma": 0.3407891094684601
+  },
+  {
+    "layer": "transformer.h.6.mlp.c_fc",
+    "gamma": 0.29250988364219666
+  },
+  {
+    "layer": "transformer.h.6.mlp.c_proj",
+    "gamma": 0.3639366030693054
+  },
+  {
+    "layer": "transformer.h.7.attn.c_attn",
+    "gamma": 0.3667319416999817
+  },
+  {
+    "layer": "transformer.h.7.attn.c_proj",
+    "gamma": 0.2696852385997772
+  },
+  {
+    "layer": "transformer.h.7.mlp.c_fc",
+    "gamma": 0.30559414625167847
+  },
+  {
+    "layer": "transformer.h.7.mlp.c_proj",
+    "gamma": 0.30291739106178284
+  },
+  {
+    "layer": "transformer.h.8.attn.c_attn",
+    "gamma": 0.34987643361091614
+  },
+  {
+    "layer": "transformer.h.8.attn.c_proj",
+    "gamma": 0.3704577088356018
+  },
+  {
+    "layer": "transformer.h.8.mlp.c_fc",
+    "gamma": 0.295318603515625
+  },
+  {
+    "layer": "transformer.h.8.mlp.c_proj",
+    "gamma": 0.37237244844436646
+  },
+  {
+    "layer": "transformer.h.9.attn.c_attn",
+    "gamma": 0.28182628750801086
+  },
+  {
+    "layer": "transformer.h.9.attn.c_proj",
+    "gamma": 0.2839200496673584
+  },
+  {
+    "layer": "transformer.h.9.mlp.c_fc",
+    "gamma": 0.3145609200000763
+  },
+  {
+    "layer": "transformer.h.9.mlp.c_proj",
+    "gamma": 0.5615962147712708
+  },
+  {
+    "layer": "transformer.h.10.attn.c_attn",
+    "gamma": 0.28164032101631165
+  },
+  {
+    "layer": "transformer.h.10.attn.c_proj",
+    "gamma": 0.38748738169670105
+  },
+  {
+    "layer": "transformer.h.10.mlp.c_fc",
+    "gamma": 0.39117828011512756
+  },
+  {
+    "layer": "transformer.h.10.mlp.c_proj",
+    "gamma": 0.627640962600708
+  },
+  {
+    "layer": "transformer.h.11.attn.c_attn",
+    "gamma": 0.3821240961551666
+  },
+  {
+    "layer": "transformer.h.11.attn.c_proj",
+    "gamma": 0.9892599582672119
+  },
+  {
+    "layer": "transformer.h.11.mlp.c_fc",
+    "gamma": 0.44244128465652466
+  },
+  {
+    "layer": "transformer.h.11.mlp.c_proj",
+    "gamma": 0.7369350790977478
+  }
+]

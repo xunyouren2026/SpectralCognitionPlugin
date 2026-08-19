@@ -1,0 +1,28 @@
+{
+  "t1": {
+    "tok_saved": 21,
+    "full_usage": {
+      "prompt_tokens": 75,
+      "completion_tokens": 300,
+      "total_tokens": 375,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 75
+    },
+    "pruned_usage": {
+      "prompt_tokens": 54,
+      "completion_tokens": 300,
+      "total_tokens": 354,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 54
+    },
+    "full_answer": "The life of a star is a grand cosmic drama, a constant battle between two opposing forces: **gravity** (which pulls inward) and **pressure** (which pushes outward). The entire story, from birth to death, is the story of this tug-of-war. Here is the detailed, step-by-step process.\n\n---\n\n### Phase 1: Birth from a Molecular Cloud (The Stellar Nursery)\n\n**Step 1: The Molecular Cloud and a Trigger**\nStars begin not in a vacuum, but inside vast, cold (10–30 Kelvin), and dense regions of the interstellar medium called **molecular clouds** (also known as stellar nurseries). These clouds are composed mostly of hydrogen molecules (H₂) and dust. They are in a state of hydrostatic equilibrium—gravity pulling inward is balanced by the thermal pressure of the gas pushing outward. \n\nTo start star formation, this equilibrium must be broken. A **trigger** is needed to compress a region of the cloud. Common triggers include:\n- A shockwave from a nearby **supernova** explosion.\n- A collision between two molecular clouds.\n- The intense radiation and stellar winds from a nearby massive star.\n\n**Step 2: Gravitational Collapse (The \"Runaway\" Phase)**\nOnce a region of the cloud is compressed, its density increases locally. Gravity in that denser region becomes stronger than the internal gas pressure. The region begins to collapse under its own weight. \n\nThis collapse is **runaway**",
+    "pruned_answer": "To understand the life of a star, we have to start in the cold, dark depths of space, and then follow a dramatic story of gravity versus pressure. \n\nHere is the step-by-step process, from a molecular cloud to a possible supernova, including the nuclear physics and the cosmic recycling that makes life possible.\n\n---\n\n### Phase 1: The Molecular Cloud and the Trigger to Collapse\nStars begin their lives in **molecular clouds**—vast, frigid (about 10 to 20 Kelvin, or -260°C) regions of space filled with gas (mostly hydrogen molecules, \\(H_2\\)) and dust. \n\nFor millions of years, these clouds sit in a state of **hydrostatic equilibrium**: the inward pull of gravity is balanced by the outward pressure of the gas (thermal pressure) and magnetic fields. \n\nTo start star formation, this balance must be broken. A **trigger** is needed—usually a shockwave from a nearby supernova explosion, a collision between two clouds, or a spiral density wave in the galaxy. This compresses a region of the cloud, increasing its density and gravity. Once gravity wins, the cloud begins to collapse inward.\n\n### Phase 2: The Protostar and the Battle of Pressures\nAs the cloud collapses, it fragments into smaller clumps. Each clump begins to spin faster (conservation of angular momentum, like a spinning ice skater pulling in their arms) and flatten into a disk."
+  },
+  "keep_ratio": 0.7
+}

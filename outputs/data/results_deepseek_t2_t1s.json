@@ -1,0 +1,30 @@
+{
+  "t2_output_direction": {
+    "sim_nn": 0.705662190914154,
+    "sim_ns": 0.4745124876499176
+  },
+  "t1_pruning_at_scale": [
+    {
+      "target_tokens": 100,
+      "orig": 100,
+      "kept": 70,
+      "saved_pct": 30.0,
+      "pruned_text_tokens": 70
+    },
+    {
+      "target_tokens": 1000,
+      "orig": 1000,
+      "kept": 700,
+      "saved_pct": 30.0,
+      "pruned_text_tokens": 700
+    },
+    {
+      "target_tokens": 10000,
+      "orig": 10000,
+      "kept": 7000,
+      "saved_pct": 30.0,
+      "pruned_text_tokens": 7000
+    }
+  ],
+  "note": "proxy embeddings via local Qwen tokenizer; black-box DeepSeek cannot expose internal activations"
+}
